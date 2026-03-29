@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title>Challenge: The changing caterpillar</title>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Roboto&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            rel="apple-touch-icon"
+            sizes="180x180"
+            href="favicon_io/apple-touch-icon.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="favicon_io/favicon-32x32.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="favicon_io/favicon-16x16.png"
+        />
+        <link rel="manifest" href="image/site.webmanifest" />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <h1>The Caterpillar</h1>
+
+        <p id="p1">
+            This is a <strong>caterpillar</strong> in its natural habitat:
+        </p>
+        <br />
+        <img
+            src="images/caterpillar_climb.jpg"
+            width="400"
+            height="300"
+            id="imgCaterpillar"
+        />
+        <br />
+        <a
+            href="https://en.wikipedia.org/wiki/Caterpillar"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Caterpillar</a
+        >
+
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <p>
+            <input type="button" id="transform" value="Metamorphose" />
+            <input
+                type="button"
+                id="restore"
+                value="Restore"
+                style="display: None"
+            />
+        </p>
+        <script src="butterfly.js"></script>
+    </body>
+</html>

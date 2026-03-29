@@ -1,0 +1,45 @@
+/* General Styles (These apply to all screen sizes) */
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: #f2eae0;
+    color: #263b6a;
+}
+
+h1 {
+    font-family: "Montserrat", "Roboto", sans-serif;
+    color: #263b6a;
+}
+img {
+    padding-left: 20px; /* Adjust the value as needed */
+}
+
+input[type="button"] {
+    border-radius: 10px;
+    border: none;
+    box-shadow: none;
+    background-color: rgb(80, 98, 255);
+    color: white;
+    padding: 10px 10px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    margin: 2px 2px;
+    cursor: pointer;
+}
+
+.result {
+    font-size: 20px;
+    font-weight: bold;
+    color: blue;
+}
+.butterfly {
+    background-color: #fff6c0;
+    display: inline-block;
+    font-family: sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: #263b6a;
+}
